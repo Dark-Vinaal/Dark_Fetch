@@ -90,7 +90,7 @@ graph TD
     B -- Not Found --> D[Continue]
     C --> E[Import Libraries: psutil, rich, GPUtil]
     D --> E
-    E --> F[Gather System Info OS, Kernel, Shell, CPU, RAM, GPU...]
+    E --> F[Gather System Info, OS, Kernel, Shell, CPU, RAM, GPU...]
     F --> G{Is rich installed?}
     G -- Yes --> H[Render with render_rich Console]
     G -- No --> I[Render with render_plain stdout]
@@ -102,4 +102,38 @@ graph TD
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is released under the **Apache License 2.0**,
+
+- ✔ You can use it
+- ✔ You can modify it
+- ✔ You can share it
+- ✔ You can contribute
+- ✔ Patent use is protected
+- ℹ State any changes you make
+
+---
+
+## 👨‍💻 Author
+
+**Vinaal R**
+
+<p align="left">
+  <a href="https://vinaalr.netlify.app/">
+    <img src="https://img.shields.io/badge/View_Portfolio-1F0A0D?style=for-the-badge&logo=netlify&logoColor=EF4444" alt="View Portfolio"/>
+  </a>
+  <a href="https://darkxzz.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_Linktree-1F0A0D?style=for-the-badge&logo=linktree&logoColor=F87171" alt="Explore Linktree"/>
+  </a>
+  <a href="https://www.linkedin.com/in/vinaal/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-1F0A0D?style=for-the-badge&logo=linkedin&logoColor=DC2626" alt="Connect on LinkedIn"/>
+  </a>
+  <a href="https://github.com/Dark-Vinaal">
+    <img src="https://img.shields.io/badge/Open_GitHub_Profile-1F0A0D?style=for-the-badge&logo=github&logoColor=B91C1C" alt="Follow Me On GitHub Profile"/>
+  </a>
+</p>
+
+---
+
+> ⭐ If you found this project useful, consider giving it a star and sharing it with fellow developers!
+
+---
